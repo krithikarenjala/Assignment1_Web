@@ -1,195 +1,131 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Formal Bio-Data of Krithika Renjala — Personal Details, Academic Record, and Declaration." />
-  <title>Bio-Data | Krithika Renjala</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bio-Data - Krithika Renjala</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="container nav-wrapper">
-      <a href="index.html" class="brand">
-        <span class="brand-mark">KR</span>
-        <span>Krithika Renjala</span>
-      </a>
 
-      <nav aria-label="Primary Navigation">
-        <ul class="nav-links" id="navLinks">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="resume.html">Resume</a></li>
-          <li><a href="biodata.html" class="active">Bio-Data</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </nav>
-
-      <div class="nav-actions">
-        <button type="button" class="icon-btn" id="themeToggle" aria-label="Toggle color theme">
-          <span id="themeIcon">&#9790;</span>
-          <span id="themeLabel">Dark</span>
-        </button>
-        <button type="button" class="icon-btn menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
-          &#9776; Menu
-        </button>
-      </div>
-    </div>
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">Krithika Renjala</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="biodata.html" class="active">Bio-Data</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
   </header>
 
-  <main>
-    <div class="container">
-      <div class="page-banner no-print">
-        <div>
-          <h1>Bio-Data</h1>
-          <p>Formal personal particulars, academic qualifications, and signed declaration.</p>
-        </div>
-        <div class="banner-actions">
-          <button type="button" class="btn btn-primary btn-sm print-btn">Print Bio-Data</button>
-          <a href="resume.html" class="btn btn-outline btn-sm">View Resume</a>
-        </div>
-      </div>
+  <main class="container">
+    <h1>Bio-Data</h1>
+    <button type="button" class="btn print-btn no-print">Print Bio-Data</button>
 
-      <div class="info-note no-print">
-        <strong>Note:</strong> Sample details (such as date of birth, parent names, and address) are pre-filled as placeholders. You can update them directly in <code>biodata.html</code> before final submission.
-      </div>
+    <h2>Personal Details</h2>
+    <table>
+      <tr>
+        <th>Full Name</th>
+        <td>Krithika Renjala</td>
+      </tr>
+      <tr>
+        <th>Father's Name</th>
+        <td>Ramesh Renjala</td>
+      </tr>
+      <tr>
+        <th>Mother's Name</th>
+        <td>Sunitha Renjala</td>
+      </tr>
+      <tr>
+        <th>Date of Birth</th>
+        <td>14 May 2005</td>
+      </tr>
+      <tr>
+        <th>Gender</th>
+        <td>Female</td>
+      </tr>
+      <tr>
+        <th>Nationality</th>
+        <td>Indian</td>
+      </tr>
+      <tr>
+        <th>Marital Status</th>
+        <td>Unmarried</td>
+      </tr>
+      <tr>
+        <th>Languages Known</th>
+        <td>English, Kannada, Hindi, Tulu</td>
+      </tr>
+      <tr>
+        <th>Phone Number</th>
+        <td>+91 98765 43210</td>
+      </tr>
+      <tr>
+        <th>Email ID</th>
+        <td>renjalakrithika@gmail.com</td>
+      </tr>
+      <tr>
+        <th>Address</th>
+        <td>Renjala House, Karkala Taluk, Udupi District, Karnataka - 574122</td>
+      </tr>
+    </table>
 
-      <article class="document-sheet">
-        <header class="resume-header">
-          <div>
-            <h2>Bio-Data</h2>
-            <p class="resume-subtitle">Krithika Renjala</p>
-          </div>
-          <div class="resume-contact-list">
-            <div>Email: <a href="mailto:renjalakrithika@gmail.com">renjalakrithika@gmail.com</a></div>
-            <div>Phone: +91 98765 43210</div>
-          </div>
-        </header>
+    <h2>Educational Qualifications</h2>
+    <table class="edu-table">
+      <thead>
+        <tr>
+          <th>Qualification</th>
+          <th>Board / University</th>
+          <th>Year</th>
+          <th>Percentage / CGPA</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>B.E. (CSE)</td>
+          <td>VTU</td>
+          <td>2027 (Pursuing)</td>
+          <td>8.9 CGPA</td>
+        </tr>
+        <tr>
+          <td>PUC (Class XII)</td>
+          <td>Karnataka PU Board</td>
+          <td>2023</td>
+          <td>92%</td>
+        </tr>
+        <tr>
+          <td>SSLC (Class X)</td>
+          <td>KSEEB</td>
+          <td>2021</td>
+          <td>94%</td>
+        </tr>
+      </tbody>
+    </table>
 
-        <section class="resume-section" aria-labelledby="personal-details-title">
-          <h3 class="resume-section-title" id="personal-details-title">Personal Information</h3>
-          <dl class="biodata-dl">
-            <dt>Full Name</dt>
-            <dd>Krithika Renjala</dd>
+    <h2>Hobbies &amp; Strengths</h2>
+    <ul>
+      <li><strong>Hobbies:</strong> Web designing, reading, solving puzzles, sketching.</li>
+      <li><strong>Strengths:</strong> Quick learner, good teamwork, and positive attitude.</li>
+    </ul>
 
-            <dt>Father&rsquo;s Name</dt>
-            <dd>Ramesh Renjala</dd>
-
-            <dt>Mother&rsquo;s Name</dt>
-            <dd>Sunitha Renjala</dd>
-
-            <dt>Date of Birth</dt>
-            <dd><time datetime="2005-05-14">14 May 2005</time></dd>
-
-            <dt>Gender</dt>
-            <dd>Female</dd>
-
-            <dt>Nationality</dt>
-            <dd>Indian</dd>
-
-            <dt>Marital Status</dt>
-            <dd>Unmarried</dd>
-
-            <dt>Languages Known</dt>
-            <dd>English, Kannada, Hindi, Tulu</dd>
-
-            <dt>Contact Number</dt>
-            <dd>+91 98765 43210</dd>
-
-            <dt>Email Address</dt>
-            <dd><a href="mailto:renjalakrithika@gmail.com">renjalakrithika@gmail.com</a></dd>
-
-            <dt>Permanent Address</dt>
-            <dd>Renjala House, Karkala Taluk, Udupi District, Karnataka &ndash; 574122, India</dd>
-          </dl>
-        </section>
-
-        <section class="resume-section" aria-labelledby="academic-table-title">
-          <h3 class="resume-section-title" id="academic-table-title">Educational Qualifications</h3>
-          <div style="overflow-x: auto;">
-            <table class="biodata-table">
-              <thead>
-                <tr>
-                  <th scope="col">Qualification</th>
-                  <th scope="col">Institution / Board</th>
-                  <th scope="col">Year of Passing</th>
-                  <th scope="col">Score / Percentage</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td>B.E. (Computer Science &amp; Engineering)</td>
-                  <td>VTU Affiliated Engineering College</td>
-                  <td>2027 (Pursuing)</td>
-                  <td>8.9 CGPA</td>
-                </tr>
-                <tr>
-                  <td>Pre-University (Class XII &ndash; PCMC)</td>
-                  <td>Karnataka Pre-University Board</td>
-                  <td>2023</td>
-                  <td>92.0%</td>
-                </tr>
-                <tr>
-                  <td>SSLC (Class X)</td>
-                  <td>KSEEB, Karnataka</td>
-                  <td>2021</td>
-                  <td>94.0%</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </section>
-
-        <section class="resume-section" aria-labelledby="interests-title">
-          <h3 class="resume-section-title" id="interests-title">Strengths &amp; Hobbies</h3>
-          <dl class="biodata-dl">
-            <dt>Key Strengths</dt>
-            <dd>Quick learner, analytical thinking, teamwork, and attention to detail.</dd>
-
-            <dt>Hobbies &amp; Interests</dt>
-            <dd>Web design, reading technology blogs, solving logic puzzles, and sketching.</dd>
-          </dl>
-        </section>
-
-        <section class="resume-section" aria-labelledby="declaration-title">
-          <h3 class="resume-section-title" id="declaration-title">Declaration</h3>
-          <div class="declaration-box">
-            <p>
-              I hereby declare that all the information furnished above is true, complete, and correct to the best of my
-              knowledge and belief.
-            </p>
-            <div class="signature-row">
-              <div>
-                <div><strong>Place:</strong> Karnataka, India</div>
-                <div><strong>Date:</strong> <span id="declarationDate">14 December 2026</span></div>
-              </div>
-              <div class="signature-block">
-                <div class="signature-line">Krithika Renjala</div>
-                <small>(Signature)</small>
-              </div>
-            </div>
-          </div>
-        </section>
-      </article>
-    </div>
+    <h2>Declaration</h2>
+    <p>
+      I hereby declare that the information given above is true and correct to the best of my knowledge.
+    </p>
+    <p>
+      <strong>Place:</strong> Karnataka<br>
+      <strong>Date:</strong> 14 December 2026<br>
+      <strong>Signature:</strong> Krithika Renjala
+    </p>
   </main>
 
-  <button type="button" class="btn btn-primary btn-sm" id="backToTop" aria-label="Scroll back to top">&uarr; Top</button>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>&copy; <span id="currentYear">2026</span> Krithika Renjala. Built with HTML5, CSS3, JavaScript &amp; jQuery.</p>
-      <p>
-        <a href="index.html">Home</a> &middot;
-        <a href="resume.html">Resume</a> &middot;
-        <a href="contact.html">Contact</a>
-      </p>
-    </div>
+  <footer>
+    <p>&copy; 2026 Krithika Renjala | Resume &amp; Bio-Data Website</p>
   </footer>
 
-  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
   <script src="js/script.js"></script>
 </body>
 </html>

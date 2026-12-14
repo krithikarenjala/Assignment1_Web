@@ -1,137 +1,64 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Personal portfolio, Resume, and Bio-Data website of Krithika Renjala." />
-  <title>Krithika Renjala | Resume &amp; Bio-Data</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home - Krithika Renjala</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="container nav-wrapper">
-      <a href="index.html" class="brand">
-        <span class="brand-mark">KR</span>
-        <span>Krithika Renjala</span>
-      </a>
 
-      <nav aria-label="Primary Navigation">
-        <ul class="nav-links" id="navLinks">
-          <li><a href="index.html" class="active">Home</a></li>
-          <li><a href="resume.html">Resume</a></li>
-          <li><a href="biodata.html">Bio-Data</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </nav>
-
-      <div class="nav-actions">
-        <button type="button" class="icon-btn" id="themeToggle" aria-label="Toggle color theme">
-          <span id="themeIcon">&#9790;</span>
-          <span id="themeLabel">Dark</span>
-        </button>
-        <button type="button" class="icon-btn menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
-          &#9776; Menu
-        </button>
-      </div>
-    </div>
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">Krithika Renjala</a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="biodata.html">Bio-Data</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
   </header>
 
-  <main>
-    <div class="container">
-      <section class="hero" aria-labelledby="hero-title">
-        <div>
-          <span class="hero-eyebrow">Personal Portfolio &amp; Dossier</span>
-          <h1 id="hero-title">Hello, I&rsquo;m Krithika Renjala</h1>
-          <p>
-            Computer Science &amp; Engineering undergraduate passionate about building clean, accessible web applications,
-            solving algorithmic problems, and crafting reliable software. Explore my structured Resume and formal Bio-Data below.
-          </p>
-          <div class="hero-actions">
-            <a href="resume.html" class="btn btn-primary">View Resume</a>
-            <a href="biodata.html" class="btn btn-outline">View Bio-Data</a>
-            <a href="contact.html" class="btn btn-outline">Get in Touch</a>
-          </div>
-        </div>
+  <main class="container">
+    <h1>Welcome to My Website</h1>
+    <p>
+      Hello! I am <strong>Krithika Renjala</strong>, a Computer Science &amp; Engineering student.
+      This multi-page website contains my Resume, Bio-Data, and Contact details.
+    </p>
 
-        <aside class="hero-profile-card" aria-label="Quick Profile Summary">
-          <div class="avatar-circle" aria-hidden="true">KR</div>
-          <h2>Krithika Renjala</h2>
-          <p class="role-label">B.E. Computer Science &amp; Engineering</p>
-          <div class="quick-meta">
-            <div><strong>Email:</strong> <a href="mailto:renjalakrithika@gmail.com">renjalakrithika@gmail.com</a></div>
-            <div><strong>Location:</strong> Karnataka, India</div>
-            <div><strong>Focus:</strong> Web Development &amp; Software Engineering</div>
-          </div>
-        </aside>
-      </section>
+    <div>
+      <a href="resume.html" class="btn">View Resume</a>
+      <a href="biodata.html" class="btn btn-outline">View Bio-Data</a>
+    </div>
 
-      <section aria-labelledby="explore-heading">
-        <h2 class="section-heading" id="explore-heading">Website Sections</h2>
-        <div class="card-grid">
-          <article class="card">
-            <h3>Professional Resume</h3>
-            <p>
-              Career objective, academic timeline, interactive categorized technical skills, project breakdowns,
-              and certifications formatted cleanly for web viewing and printing.
-            </p>
-            <a href="resume.html" class="btn btn-outline btn-sm">Open Resume &rarr;</a>
-          </article>
+    <h2>Explore Pages</h2>
+    <div class="card-box">
+      <div class="card">
+        <h3>Resume</h3>
+        <p>Includes my career objective, education, technical skills, and academic projects.</p>
+        <a href="resume.html" class="btn">Open Resume</a>
+      </div>
 
-          <article class="card">
-            <h3>Formal Bio-Data</h3>
-            <p>
-              Structured personal particulars, family &amp; language background, educational qualifications table,
-              personal interests, and signed declaration.
-            </p>
-            <a href="biodata.html" class="btn btn-outline btn-sm">Open Bio-Data &rarr;</a>
-          </article>
+      <div class="card">
+        <h3>Bio-Data</h3>
+        <p>Includes personal details, languages known, educational table, and declaration.</p>
+        <a href="biodata.html" class="btn">Open Bio-Data</a>
+      </div>
 
-          <article class="card">
-            <h3>Contact &amp; Inquiry</h3>
-            <p>
-              Direct communication details and an interactive jQuery-validated contact form for academic,
-              internship, or project inquiries.
-            </p>
-            <a href="contact.html" class="btn btn-outline btn-sm">Contact Page &rarr;</a>
-          </article>
-        </div>
-      </section>
-
-      <section aria-labelledby="highlights-heading">
-        <h2 class="section-heading" id="highlights-heading">Core Competencies</h2>
-        <div class="card">
-          <div class="skills-grid">
-            <span class="skill-badge">HTML5 &amp; Semantic Markup</span>
-            <span class="skill-badge">CSS3 &amp; Responsive Design</span>
-            <span class="skill-badge">JavaScript (ES6+)</span>
-            <span class="skill-badge">jQuery</span>
-            <span class="skill-badge">Python &amp; Java</span>
-            <span class="skill-badge">SQL &amp; Databases</span>
-            <span class="skill-badge">Git &amp; GitHub</span>
-            <span class="skill-badge">Problem Solving</span>
-          </div>
-        </div>
-      </section>
+      <div class="card">
+        <h3>Contact</h3>
+        <p>Includes my email address and a simple contact form to send a message.</p>
+        <a href="contact.html" class="btn">Open Contact</a>
+      </div>
     </div>
   </main>
 
-  <button type="button" class="btn btn-primary btn-sm" id="backToTop" aria-label="Scroll back to top">&uarr; Top</button>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>&copy; <span id="currentYear">2026</span> Krithika Renjala. Built with HTML5, CSS3, JavaScript &amp; jQuery.</p>
-      <p>
-        <a href="resume.html">Resume</a> &middot;
-        <a href="biodata.html">Bio-Data</a> &middot;
-        <a href="contact.html">Contact</a>
-      </p>
-    </div>
+  <footer>
+    <p>&copy; 2026 Krithika Renjala | Resume &amp; Bio-Data Website</p>
   </footer>
 
-  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
   <script src="js/script.js"></script>
 </body>
 </html>
