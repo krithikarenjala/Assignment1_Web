@@ -1,12 +1,11 @@
 # Resume & Bio-Data Website
 
-A simple multi-page website containing **Home**, **Resume**, **Bio-Data**, and **Contact** pages built with HTML, CSS, JavaScript, and jQuery.
+A simple multi-page website containing **Home**, **Resume**, and **Bio-Data** pages built with HTML, CSS, JavaScript, and jQuery.
 
 ## Files
 - `index.html` - Home page
 - `resume.html` - Resume page with skill filter and collapsible projects
 - `biodata.html` - Bio-Data page with personal and educational tables
-- `contact.html` - Contact page with jQuery form validation
 - `css/style.css` - Simple CSS styling
 - `js/script.js` - Simple jQuery & JavaScript interactivity
 

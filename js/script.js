@@ -27,26 +27,4 @@ $(document).ready(function () {
     $(this).next(".project-info").slideToggle();
   });
 
-  // 4. Simple form validation on Contact page
-  $("#contactForm").submit(function (event) {
-    event.preventDefault();
-
-    var name = $("#name").val().trim();
-    var email = $("#email").val().trim();
-    var message = $("#message").val().trim();
-    var statusBox = $("#formStatus");
-
-    statusBox.removeClass("success error").hide();
-
-    if (name === "" || email === "" || message === "") {
-      statusBox.addClass("error").text("Please fill in all fields.").show();
-    } else {
-      statusBox
-        .addClass("success")
-        .text("Thank you, " + name + "! Your message has been received.")
-        .show();
-      $("#contactForm")[0].reset();
-    }
-  });
-
 });
