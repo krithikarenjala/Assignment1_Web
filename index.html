@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Home - Krithika Renjala</title>
+  <title>Krithika Renjala | Portfolio</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -16,7 +16,7 @@
       </a>
       <button type="button" id="menuBtn" class="menu-btn">&#9776; Menu</button>
       <ul class="nav-links">
-        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="index.html" class="active">Portfolio</a></li>
         <li><a href="resume.html">Resume</a></li>
         <li><a href="biodata.html">Bio-Data</a></li>
       </ul>
@@ -24,65 +24,147 @@
   </header>
 
   <main class="container">
+    <!-- Hero Banner -->
     <section class="hero">
       <div class="hero-text">
-        <span class="tag">CSE Undergraduate</span>
-        <h1>Hello, I'm Krithika Renjala</h1>
+        <span class="tag">Web Developer &amp; CSE Student</span>
+        <h1>Hi, I'm Krithika Renjala</h1>
         <p>
-          Computer Science &amp; Engineering student passionate about web development and software engineering.
-          Explore my Resume, Bio-Data, and Contact details below.
+          Computer Science &amp; Engineering undergraduate (2024 &ndash; 2028) passionate about building clean,
+          responsive websites and practical software solutions.
         </p>
         <div>
-          <a href="resume.html" class="btn">View Resume</a>
-          <a href="biodata.html" class="btn btn-outline">View Bio-Data</a>
+          <a href="#projects" class="btn btn-light">View Projects</a>
+          <a href="resume.html" class="btn">Resume</a>
+          <a href="biodata.html" class="btn btn-outline">Bio-Data</a>
         </div>
       </div>
-      <div class="avatar-box">KR</div>
+
+      <div class="hero-profile">
+        <div class="avatar-box">KR</div>
+        <h3>Krithika Renjala</h3>
+        <p>B.E. CSE &bull; 8.6 CGPA</p>
+        <p>Karnataka, India</p>
+      </div>
     </section>
 
-    <h2>Explore Pages</h2>
-    <div class="card-box">
-      <div class="card">
-        <h3>Resume</h3>
-        <p>Includes my career objective, education, interactive skill filter, and academic projects.</p>
-        <a href="resume.html" class="btn">Open Resume</a>
-      </div>
+    <!-- About Me -->
+    <section class="section-card">
+      <h2>About Me</h2>
+      <p>
+        I am a Computer Science &amp; Engineering student with a strong interest in front-end web design,
+        programming fundamentals, and database systems. I enjoy turning ideas into simple, user-friendly
+        web applications using HTML5, CSS3, JavaScript, jQuery, and Python.
+      </p>
+    </section>
 
-      <div class="card">
-        <h3>Bio-Data</h3>
-        <p>Includes personal details, languages known, educational table, and declaration.</p>
-        <a href="biodata.html" class="btn">Open Bio-Data</a>
+    <!-- Skills Showcase -->
+    <section class="section-card">
+      <h2>Technical Skills</h2>
+      <div class="skills-wrap">
+        <span class="skill-tag">HTML5</span>
+        <span class="skill-tag">CSS3 &amp; Responsive UI</span>
+        <span class="skill-tag">JavaScript</span>
+        <span class="skill-tag">jQuery</span>
+        <span class="skill-tag">Python</span>
+        <span class="skill-tag">Java</span>
+        <span class="skill-tag">C</span>
+        <span class="skill-tag">MySQL</span>
+        <span class="skill-tag">Git &amp; GitHub</span>
       </div>
-    </div>
+    </section>
 
-    <h2>Contact Information</h2>
-    <div class="contact-grid">
-      <div class="contact-item">
-        <strong>Email</strong>
-        <a href="mailto:renjalakrithika@gmail.com">renjalakrithika@gmail.com</a>
-      </div>
+    <!-- Featured Projects -->
+    <section class="section-card" id="projects">
+      <h2>Featured Projects</h2>
+      <div class="card-box">
+        <div class="card">
+          <h3>Personal Portfolio &amp; Resume Site</h3>
+          <p>
+            Responsive multi-page portfolio featuring Resume, Bio-Data, skill filtering, and print support,
+            hosted live on GitHub Pages.
+          </p>
+          <div>
+            <span class="tech-badge">HTML5</span>
+            <span class="tech-badge">CSS3</span>
+            <span class="tech-badge">jQuery</span>
+          </div>
+        </div>
 
-      <div class="contact-item">
-        <strong>Phone</strong>
-        <a href="tel:+919876543210">+91 98765 43210</a>
-      </div>
+        <div class="card">
+          <h3>Student Attendance Tracker</h3>
+          <p>
+            Lightweight academic utility to record subject-wise student attendance and monitor minimum
+            percentage thresholds.
+          </p>
+          <div>
+            <span class="tech-badge">Python</span>
+            <span class="tech-badge">SQLite</span>
+          </div>
+        </div>
 
-      <div class="contact-item">
-        <strong>Location</strong>
-        <span>Karkala, Udupi, Karnataka</span>
+        <div class="card">
+          <h3>Interactive Quiz Web App</h3>
+          <p>
+            Browser-based multiple-choice quiz with instant score calculation and clean responsive card layout.
+          </p>
+          <div>
+            <span class="tech-badge">JavaScript</span>
+            <span class="tech-badge">CSS3</span>
+          </div>
+        </div>
       </div>
+    </section>
 
-      <div class="contact-item">
-        <strong>GitHub</strong>
-        <a href="https://github.com/krithikarenjala" target="_blank">github.com/krithikarenjala</a>
+    <!-- Documents (Resume & Bio-Data) -->
+    <section class="section-card">
+      <h2>Resume &amp; Bio-Data</h2>
+      <div class="card-box">
+        <div class="card">
+          <h3>Curriculum Vitae / Resume</h3>
+          <p>View my full education timeline, categorized technical skills, projects, and certifications.</p>
+          <a href="resume.html" class="btn">Open Resume</a>
+        </div>
+
+        <div class="card">
+          <h3>Formal Bio-Data</h3>
+          <p>View personal particulars, family background, educational table, strengths, and declaration.</p>
+          <a href="biodata.html" class="btn">Open Bio-Data</a>
+        </div>
       </div>
-    </div>
+    </section>
+
+    <!-- Contact Information -->
+    <section class="section-card" id="contact">
+      <h2>Contact Information</h2>
+      <div class="contact-grid">
+        <div class="contact-item">
+          <strong>Email</strong>
+          <a href="mailto:renjalakrithika@gmail.com">renjalakrithika@gmail.com</a>
+        </div>
+
+        <div class="contact-item">
+          <strong>Phone</strong>
+          <a href="tel:+919876543210">+91 98765 43210</a>
+        </div>
+
+        <div class="contact-item">
+          <strong>Location</strong>
+          <span>Karkala, Udupi, Karnataka</span>
+        </div>
+
+        <div class="contact-item">
+          <strong>GitHub</strong>
+          <a href="https://github.com/krithikarenjala" target="_blank">github.com/krithikarenjala</a>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer>
     <p>
-      &copy; 2026 Krithika Renjala |
-      <a href="mailto:renjalakrithika@gmail.com">renjalakrithika@gmail.com</a> |
+      &copy; 2026 Krithika Renjala &bull;
+      <a href="mailto:renjalakrithika@gmail.com">renjalakrithika@gmail.com</a> &bull;
       <a href="https://github.com/krithikarenjala" target="_blank">GitHub</a>
     </p>
   </footer>
