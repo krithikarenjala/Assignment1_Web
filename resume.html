@@ -1,18 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Resume - Krithika Renjala</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
 
   <header>
     <nav class="navbar">
-      <a href="index.html" class="logo">Krithika Renjala</a>
+      <a href="index.html" class="logo">
+        <span class="logo-badge">KR</span>
+        <span>Krithika Renjala</span>
+      </a>
+      <button type="button" id="menuBtn" class="menu-btn">&#9776; Menu</button>
       <ul class="nav-links">
         <li><a href="index.html">Home</a></li>
         <li><a href="resume.html" class="active">Resume</a></li>
@@ -23,11 +25,12 @@
 
   <main class="container">
     <h1>Krithika Renjala</h1>
-    <p>
-      Email: <a href="mailto:renjalakrithika@gmail.com">renjalakrithika@gmail.com</a> |
-      Phone: +91 98765 43210 |
-      Location: Karnataka, India
-    </p>
+    <div class="contact-bar">
+      <span><strong>Email:</strong> <a href="mailto:renjalakrithika@gmail.com">renjalakrithika@gmail.com</a></span>
+      <span><strong>Phone:</strong> <a href="tel:+919876543210">+91 98765 43210</a></span>
+      <span><strong>Location:</strong> Karnataka, India</span>
+      <span><strong>GitHub:</strong> <a href="https://github.com/krithikarenjala" target="_blank">krithikarenjala</a></span>
+    </div>
     <button type="button" class="btn print-btn no-print">Print Resume</button>
 
     <h2>Career Objective</h2>
@@ -37,14 +40,20 @@
     </p>
 
     <h2>Education</h2>
-    <h3>B.E. in Computer Science &amp; Engineering (2024 - 2028)</h3>
-    <p>VTU Affiliated Institution | CGPA: 8.6 / 10</p>
+    <div class="edu-item">
+      <h3>B.E. in Computer Science &amp; Engineering (2024 - 2028)</h3>
+      <p>VTU Affiliated Institution | CGPA: 8.6 / 10</p>
+    </div>
 
-    <h3>PUC / Class XII (2022 - 2024)</h3>
-    <p>Karnataka Pre-University Board | Percentage: 89%</p>
+    <div class="edu-item">
+      <h3>PUC / Class XII (2022 - 2024)</h3>
+      <p>Karnataka Pre-University Board | Percentage: 89%</p>
+    </div>
 
-    <h3>SSLC / Class X (2022)</h3>
-    <p>Karnataka Secondary Education Examination Board | Percentage: 98%</p>
+    <div class="edu-item">
+      <h3>SSLC / Class X (2022)</h3>
+      <p>Karnataka Secondary Education Examination Board | Percentage: 98%</p>
+    </div>
 
     <h2>Technical Skills</h2>
     <div class="filter-buttons no-print">
@@ -54,7 +63,7 @@
       <button type="button" class="filter-btn" data-category="tools">Tools</button>
     </div>
 
-    <div>
+    <div class="skills-wrap">
       <span class="skill-tag" data-category="web">HTML5</span>
       <span class="skill-tag" data-category="web">CSS3</span>
       <span class="skill-tag" data-category="web">JavaScript</span>
@@ -69,14 +78,20 @@
     <h2>Projects <small class="no-print">(Click a title to show/hide details)</small></h2>
 
     <div class="project-box">
-      <div class="project-title">1. Personal Resume &amp; Bio-Data Website</div>
+      <div class="project-title">
+        <span>1. Personal Resume &amp; Bio-Data Website</span>
+        <span class="no-print">+</span>
+      </div>
       <div class="project-info">
-        <p>Built a multi-page website using HTML, CSS, JavaScript, and jQuery, hosted on GitHub Pages.</p>
+        <p>Built a responsive multi-page website using HTML, CSS, JavaScript, and jQuery, hosted on GitHub Pages.</p>
       </div>
     </div>
 
     <div class="project-box">
-      <div class="project-title">2. Student Attendance Tracker</div>
+      <div class="project-title">
+        <span>2. Student Attendance Tracker</span>
+        <span class="no-print">+</span>
+      </div>
       <div class="project-info">
         <p>Created a simple Python and SQLite program to track subject-wise student attendance.</p>
       </div>
@@ -90,11 +105,14 @@
   </main>
 
   <footer>
-    <p>&copy; 2026 Krithika Renjala | Resume &amp; Bio-Data Website</p>
+    <p>
+      &copy; 2026 Krithika Renjala |
+      <a href="mailto:renjalakrithika@gmail.com">renjalakrithika@gmail.com</a> |
+      <a href="https://github.com/krithikarenjala" target="_blank">GitHub</a>
+    </p>
   </footer>
 
   <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
   <script src="js/script.js"></script>
 </body>
-
 </html>

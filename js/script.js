@@ -2,12 +2,17 @@
 
 $(document).ready(function () {
 
-  // 1. Print button on Resume and Bio-Data pages
+  // 1. Mobile navigation menu toggle
+  $("#menuBtn").click(function () {
+    $(".nav-links").slideToggle(200);
+  });
+
+  // 2. Print button on Resume and Bio-Data pages
   $(".print-btn").click(function () {
     window.print();
   });
 
-  // 2. Filter skills on Resume page
+  // 3. Filter skills on Resume page
   $(".filter-btn").click(function () {
     var category = $(this).data("category");
 
@@ -22,9 +27,9 @@ $(document).ready(function () {
     }
   });
 
-  // 3. Show or hide project details on Resume page
+  // 4. Show or hide project details on Resume page
   $(".project-title").click(function () {
-    $(this).next(".project-info").slideToggle();
+    $(this).next(".project-info").slideToggle(200);
   });
 
 });

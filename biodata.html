@@ -1,18 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Bio-Data - Krithika Renjala</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
 
   <header>
     <nav class="navbar">
-      <a href="index.html" class="logo">Krithika Renjala</a>
+      <a href="index.html" class="logo">
+        <span class="logo-badge">KR</span>
+        <span>Krithika Renjala</span>
+      </a>
+      <button type="button" id="menuBtn" class="menu-btn">&#9776; Menu</button>
       <ul class="nav-links">
         <li><a href="index.html">Home</a></li>
         <li><a href="resume.html">Resume</a></li>
@@ -25,85 +27,93 @@
     <h1>Bio-Data</h1>
     <button type="button" class="btn print-btn no-print">Print Bio-Data</button>
 
-    <h2>Personal Details</h2>
-    <table>
-      <tr>
-        <th>Full Name</th>
-        <td>Krithika Renjala</td>
-      </tr>
-      <tr>
-        <th>Father's Name</th>
-        <td>Bhoja</td>
-      </tr>
-      <tr>
-        <th>Mother's Name</th>
-        <td>Shobha</td>
-      </tr>
-      <tr>
-        <th>Date of Birth</th>
-        <td>29 January 2007</td>
-      </tr>
-      <tr>
-        <th>Gender</th>
-        <td>Female</td>
-      </tr>
-      <tr>
-        <th>Nationality</th>
-        <td>Indian</td>
-      </tr>
-      <tr>
-        <th>Marital Status</th>
-        <td>Unmarried</td>
-      </tr>
-      <tr>
-        <th>Languages Known</th>
-        <td>English, Kannada, Hindi, Tulu</td>
-      </tr>
-      <tr>
-        <th>Phone Number</th>
-        <td>+91 98765 43210</td>
-      </tr>
-      <tr>
-        <th>Email ID</th>
-        <td>renjalakrithika@gmail.com</td>
-      </tr>
-      <tr>
-        <th>Address</th>
-        <td>Renjala House, Karkala Taluk, Udupi District, Karnataka - 574122</td>
-      </tr>
-    </table>
+    <h2>Personal &amp; Contact Details</h2>
+    <div class="table-wrap">
+      <table>
+        <tr>
+          <th>Full Name</th>
+          <td>Krithika Renjala</td>
+        </tr>
+        <tr>
+          <th>Father's Name</th>
+          <td>Bhoja</td>
+        </tr>
+        <tr>
+          <th>Mother's Name</th>
+          <td>Shobha</td>
+        </tr>
+        <tr>
+          <th>Date of Birth</th>
+          <td>29 January 2007</td>
+        </tr>
+        <tr>
+          <th>Gender</th>
+          <td>Female</td>
+        </tr>
+        <tr>
+          <th>Nationality</th>
+          <td>Indian</td>
+        </tr>
+        <tr>
+          <th>Marital Status</th>
+          <td>Unmarried</td>
+        </tr>
+        <tr>
+          <th>Languages Known</th>
+          <td>English, Kannada, Hindi, Tulu</td>
+        </tr>
+        <tr>
+          <th>Phone Number</th>
+          <td><a href="tel:+919876543210">+91 98765 43210</a></td>
+        </tr>
+        <tr>
+          <th>Email ID</th>
+          <td><a href="mailto:renjalakrithika@gmail.com">renjalakrithika@gmail.com</a></td>
+        </tr>
+        <tr>
+          <th>GitHub Profile</th>
+          <td><a href="https://github.com/krithikarenjala" target="_blank">github.com/krithikarenjala</a></td>
+        </tr>
+        <tr>
+          <th>Address</th>
+          <td>Renjala House, Karkala Taluk, Udupi District, Karnataka - 574122</td>
+        </tr>
+      </table>
+    </div>
 
     <h2>Educational Qualifications</h2>
-    <table class="edu-table">
-      <thead>
-        <tr>
-          <th>Qualification</th>
-          <th>Board / University</th>
-          <th>Year</th>
-          <th>Percentage / CGPA</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>B.E. (CSE)</td>
-          <td>VTU</td>
-          <td>2028 (Pursuing)</td>
-          <td>8.6 CGPA</td>
-        </tr>
-        <tr>
-          <td>PUC (Class XII)</td>
-          <td>Karnataka PU Board</td>
-          <td>2024</td>
-          <td>89%</td>
-        </tr>
-        <tr>
-          <td>SSLC (Class X)</td>
-          <td>KSEEB</td>
-          <td>2022</td>
-          <td>98%</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="table-wrap">
+      <table class="edu-table">
+        <thead>
+          <tr>
+            <th>Qualification</th>
+            <th>Board / University</th>
+            <th>Year</th>
+            <th>Percentage / CGPA</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>B.E. (CSE)</td>
+            <td>VTU</td>
+            <td>2028 (Pursuing)</td>
+            <td>8.6 CGPA</td>
+          </tr>
+          <tr>
+            <td>PUC (Class XII)</td>
+            <td>Karnataka PU Board</td>
+            <td>2024</td>
+            <td>89%</td>
+          </tr>
+          <tr>
+            <td>SSLC (Class X)</td>
+            <td>KSEEB</td>
+            <td>2022</td>
+            <td>98%</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
     <h2>Hobbies &amp; Strengths</h2>
     <ul>
@@ -112,22 +122,27 @@
     </ul>
 
     <h2>Declaration</h2>
-    <p>
-      I hereby declare that the information given above is true and correct to the best of my knowledge.
-    </p>
-    <p>
-      <strong>Place:</strong> Karnataka<br>
-      <strong>Date:</strong> 14 December 2026<br>
-      <strong>Signature:</strong> Krithika Renjala
-    </p>
+    <div class="declaration-box">
+      <p>
+        I hereby declare that the information given above is true and correct to the best of my knowledge.
+      </p>
+      <p>
+        <strong>Place:</strong> Karnataka<br>
+        <strong>Date:</strong> 14 December 2026<br>
+        <strong>Signature:</strong> Krithika Renjala
+      </p>
+    </div>
   </main>
 
   <footer>
-    <p>&copy; 2026 Krithika Renjala | Resume &amp; Bio-Data Website</p>
+    <p>
+      &copy; 2026 Krithika Renjala |
+      <a href="mailto:renjalakrithika@gmail.com">renjalakrithika@gmail.com</a> |
+      <a href="https://github.com/krithikarenjala" target="_blank">GitHub</a>
+    </p>
   </footer>
 
   <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
   <script src="js/script.js"></script>
 </body>
-
 </html>
