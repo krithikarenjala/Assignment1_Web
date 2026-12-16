@@ -300,18 +300,6 @@ li {
   box-shadow: 0 10px 22px rgba(15, 23, 42, 0.08);
 }
 
-.tech-badge {
-  display: inline-block;
-  background-color: #ccfbf1;
-  color: #0f766e;
-  font-size: 12px;
-  font-weight: 600;
-  padding: 3px 10px;
-  border-radius: 20px;
-  margin-right: 5px;
-  margin-top: 6px;
-}
-
 /* Contact Grid */
 .contact-grid {
   display: grid;
